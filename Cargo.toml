@@ -1,6 +1,6 @@
 [package]
 name = "scryfall"
-version = "0.26.0"
+version = "0.26.1"
 authors = ["Mendess2526 <pedro.mendes.26@gmail.com>"]
 edition = "2021"
 description = "A wrapper around the scryfall magic the gathering api"
@@ -40,7 +40,6 @@ reqwest = {version = "0.13", default-features = false, features = ["json" ,"bloc
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 serde_urlencoded = "0.7"
-static_assertions = "1"
 thiserror = "1"
 tinyvec = "1"
 tokio = { version = "1", default-features = false, features = ["sync", "fs"] }
